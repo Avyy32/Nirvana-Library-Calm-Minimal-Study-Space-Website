@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rules & Timings — Nirvana Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <div class="logo-mark">N</div>
+        <div class="brand-title">
+          <div class="name">Nirvana Library</div>
+          <div class="sub">C Block, Sector 50 — Gurgaon</div>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="plans.html">Plans</a>
+        <a href="rules.html">Rules</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <button class="btn-primary" onclick="location.href='plans.html'">Join Now</button>
+      <button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section fade-up">
+      <div class="title">Timings</div>
+      <div class="grid-3" style="margin-top:12px">
+        <div class="feature">
+          <div class="icon">🕖</div>
+          <div><div style="font-weight:700">Open Daily</div><div class="muted">open 24 hours</div></div>
+        </div>
+        <div class="feature">
+          <div class="icon">📅</div>
+          <div><div style="font-weight:700">Closed On</div><div class="muted">Major national holidays</div></div>
+        </div>
+        <div class="feature">
+          <div class="icon">📢</div>
+          <div><div style="font-weight:700">Updates</div><div class="muted">Announcements via WhatsApp & Google profile</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section fade-up">
+      <div class="title">General Rules</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px">
+        <div class="contact-card">
+          <ul style="margin:0 0 0 18px;color:var(--muted)">
+            <li>Maintain complete silence inside study areas.</li>
+            <li>Keep phones on silent / vibrate.</li>
+            <li>Outside food not allowed in study zones.</li>
+            <li>Keep your seat clean before leaving.</li>
+            <li>Handle furniture and equipment with care.</li>
+            <li>Personal belongings are your responsibility.</li>
+          </ul>
+        </div>
+
+        <div class="contact-card">
+          <div style="font-weight:800">Seat Booking & Membership</div>
+          <div class="muted" style="margin-top:8px">Seats are first-come-first-served unless a cabin is reserved. Please carry a valid ID for membership verification and renew before expiry to continue enjoying benefits.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section fade-up">
+      <div class="title">Cafeteria & Facilities</div>
+      <div class="grid-3" style="margin-top:12px">
+        <div class="feature">
+          <div class="icon">☕</div>
+          <div><div style="font-weight:700">Connected Cafeteria</div><div class="muted">Coffee, tea, Maggi, sandwiches and quick bites</div></div>
+        </div>
+        <div class="feature">
+          <div class="icon">🚻</div>
+          <div><div style="font-weight:700">Clean Washrooms</div><div class="muted">Regular cleaning & hygiene maintained</div></div>
+        </div>
+        <div class="feature">
+          <div class="icon">💧</div>
+          <div><div style="font-weight:700">RO Drinking Water</div><div class="muted">Available for all members</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section fade-up">
+      <div class="title">Code of Conduct</div>
+      <div class="contact-card" style="margin-top:12px">
+        <div>“Nirvana Library is a peaceful, distraction-free environment. Anyone violating rules may be asked to leave to maintain the ambience for others.”</div>
+      </div>
+    </section>
+
+    <section class="section fade-up">
+      <div class="title">Need Assistance?</div>
+      <div class="contact-card" style="margin-top:12px">
+        <div><strong>WhatsApp:</strong> <a href="https://wa.me/919953441100" style="text-decoration:none;color:var(--primary)">+91 9953441100</a></div>
+        <div class="muted" style="margin-top:6px">For any questions regarding rules, bookings or facilities, message us on WhatsApp — we respond quickly.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div>
+          <div style="font-weight:800">Nirvana Library</div>
+          <div class="muted">C40, Basement, Mayfield Garden, Block C, Sector 50, Gurugram</div>
+        </div>
+        <div style="text-align:right"><div class="muted">Open 24/7</div></div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="whatsapp-float">
+    <a class="wp-btn" href="https://wa.me/919953441100?text=I%20have%20a%20question%20about%20rules" target="_blank" aria-label="WhatsApp">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M20.52 3.48C18.42 1.38 15.49 0.5 12.82 1.04 9.6 1.65 7.01 4.93 7 8.82 6.99 10.28 7.49 11.68 8.38 12.86L7 16.5l3.84-1.01c1.17.62 2.47.95 3.8.95 3.5 0 6.83-2.27 7.64-5.68.53-2.48-.27-5.17-2.06-6.92z"/></svg>
+    </a>
+    <div class="wp-badge">ENQUIRE</div>
+  </div>
+
+<script>
+  function toggleMenu(){
+    const nav = document.querySelector('.nav');
+    if(!nav) return;
+    if(nav.style.display === 'flex') nav.style.display = '';
+    else nav.style.display = 'flex';
+  }
+  document.querySelectorAll('.fade-up').forEach(el=>new IntersectionObserver((entries)=>{entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('show') })},{threshold:0.12}).observe(el));
+</script>
+</body>
+</html>

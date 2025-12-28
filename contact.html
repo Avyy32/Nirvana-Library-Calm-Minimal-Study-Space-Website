@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Nirvana Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <div class="logo-mark">N</div>
+        <div class="brand-title">
+          <div class="name">Nirvana Library</div>
+          <div class="sub">C Block, Sector 50 — Gurgaon</div>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="plans.html">Plans</a>
+        <a href="rules.html">Rules</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <button class="btn-primary" onclick="location.href='plans.html'">Join Now</button>
+      <button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section fade-up">
+      <div class="title">Contact & Visit</div>
+      <div style="display:grid;grid-template-columns:1fr 360px;gap:18px;align-items:start;margin-top:12px">
+        <div>
+          <h2 style="margin:0 0 8px;font-family:Poppins">Come visit Nirvana Library</h2>
+          <p class="muted">For quick queries and bookings, message us on WhatsApp — we respond fast.</p>
+
+          <div style="margin-top:16px">
+            <div class="contact-card">
+              <div><strong>Address</strong></div>
+              <div class="muted">C40, Basement, Mayfield Garden, Block C, Sector 50, Gurugram</div>
+              <div style="margin-top:8px"><strong>Timings</strong></div>
+              <div class="muted">24 hours open</div>
+              <div style="margin-top:8px"><strong>WhatsApp</strong></div>
+              <div><a href="https://wa.me/919953441100" style="text-decoration:none;font-weight:700;color:var(--primary)">+91 9953441100</a></div>
+            </div>
+          </div>
+
+          <div style="margin-top:14px" class="muted">We use WhatsApp for all bookings — quick, simple and instant confirmation.</div>
+        </div>
+
+        <div>
+          <div class="contact-card">
+            <div style="font-weight:800">Quick Actions</div>
+            <div style="margin-top:10px;display:flex;flex-direction:column;gap:12px">
+              <a class="btn-primary" href="https://wa.me/919953441100?text=Hello%20I%20want%20to%20book%20a%20seat" target="_blank">Book a Seat</a>
+              <a style="padding:10px 14px;border-radius:12px;background:transparent;border:1px solid rgba(0,0,0,0.04);text-align:center;text-decoration:none;color:var(--text);font-weight:700" href="https://wa.me/919953441100?text=I%20want%20to%20know%20about%20plans" target="_blank">Ask about Plans</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div>
+          <div style="font-weight:800">Nirvana Library</div>
+          <div class="muted">C40, Basement, Mayfield Garden, Block C, Sector 50, Gurugram</div>
+        </div>
+        <div style="text-align:right"><div class="muted">Open: 24/7</div></div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="whatsapp-float">
+    <a class="wp-btn" href="https://wa.me/919953441100?text=Hi%2C%20I%20would%20like%20to%20visit" target="_blank" aria-label="WhatsApp">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M20.52 3.48C18.42 1.38 15.49 0.5 12.82 1.04 9.6 1.65 7.01 4.93 7 8.82 6.99 10.28 7.49 11.68 8.38 12.86L7 16.5l3.84-1.01c1.17.62 2.47.95 3.8.95 3.5 0 6.83-2.27 7.64-5.68.53-2.48-.27-5.17-2.06-6.92z"/></svg>
+    </a>
+    <div class="wp-badge">ENQUIRE</div>
+  </div>
+
+<script>
+  function toggleMenu(){
+    const nav = document.querySelector('.nav');
+    if(!nav) return;
+    if(nav.style.display === 'flex') nav.style.display = '';
+    else nav.style.display = 'flex';
+  }
+  document.querySelectorAll('.fade-up').forEach(el=>new IntersectionObserver((entries)=>{entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('show') })},{threshold:0.12}).observe(el));
+</script>
+</body>
+</html>
